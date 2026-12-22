@@ -3,6 +3,7 @@ Difficulty: Easy–Medium
 Imagine you're building a Steam statistics dashboard.
 
 You receive this data:
+
 const players = [
 { username: "Shadow", kills: 25, deaths: 10, wins: 8 },
 
