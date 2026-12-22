@@ -3,12 +3,15 @@ Difficulty: Easy–Medium
 Imagine you're building a Steam statistics dashboard.
 
 You receive this data:
-
 const players = [
 { username: "Shadow", kills: 25, deaths: 10, wins: 8 },
+
 { username: "Ghost", kills: 12, deaths: 15, wins: 3 },
+
 { username: "Viper", kills: 30, deaths: 5, wins: 10 },
+
 { username: "Blaze", kills: 18, deaths: 12, wins: 6 },
+
 { username: "Frost", kills: 8, deaths: 20, wins: 2 }
 ];
 
